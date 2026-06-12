@@ -1,0 +1,1532 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260612203718I0QPZS</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260612203718RJCNFV</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>&quot;Exploradores del lenguaje: Creamos nuestro cuaderno digital&quot;.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Situación de Aprendizaje para el desarrollo del lenguaje oral, la comunicación y la competencia digital en Educación Primaria</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Noelia Jiménez Párraga</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Situación de Aprendizaje dirigida al alumnado de Educación Primaria en el área de Audición y Lenguaje. A través de la creación de un cuento digital interactivo, el alumnado desarrolla habilidades de comprensión y expresión oral, construcción de frases, secuenciación de historias y competencia digital mediante el uso de herramientas como Genially y Canva, aplicando los principios del Diseño Universal para el Aprendizaje (DUA).</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1781287947490</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mqb8uoop-s5kjreg4x</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Portada. Exploradores del Lenguaje: Aprendemos a comunicarnos con tecnología</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Portada. Exploradores del Lenguaje: Aprendemos a comunicarnos con tecnología</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Portada. Exploradores del Lenguaje: Aprendemos a comunicarnos con tecnología</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mqb8uoop-s5kjreg4x</odePageId>
+      <odeBlockId>block-1781201286035-17uebhunq</odeBlockId>
+      <blockName>Portada</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mqb8uoop-s5kjreg4x</odePageId>
+          <odeBlockId>block-1781201286035-17uebhunq</odeBlockId>
+          <odeIdeviceId>idevice-1781201286034-0u08crk65</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p> <img src="{{context_path}}/content/resources/Captura de pantalla 2026-06-11 201133.png" width="419" height="278" alt="" /></p>
+<p>Exploradores del Lenguaje: Aprendemos a comunicarnos con tecnología<br />Bienvenidos<br />En esta situación de aprendizaje nos convertiremos en auténticos exploradores del lenguaje. A través de cuentos, pictogramas, herramientas digitales y actividades comunicativas aprenderemos nuevas palabras, construiremos frases y mejoraremos nuestra expresión oral.</p>
+<p>Al finalizar, crearemos nuestro propio Cuaderno Digital de Exploradores del Lenguaje, donde recogeremos todos nuestros aprendizajes.</p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1781201286034-0u08crk65","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p> <img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-06-11 201133.png\" width=\"419\" height=\"278\" alt=\"\" /></p>\n<p>Exploradores del Lenguaje: Aprendemos a comunicarnos con tecnología<br />Bienvenidos<br />En esta situación de aprendizaje nos convertiremos en auténticos exploradores del lenguaje. A través de cuentos, pictogramas, herramientas digitales y actividades comunicativas aprenderemos nuevas palabras, construiremos frases y mejoraremos nuestra expresión oral.</p>\n<p>Al finalizar, crearemos nuestro propio Cuaderno Digital de Exploradores del Lenguaje, donde recogeremos todos nuestros aprendizajes.</p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mqb8uoov-aaw84n3h1</odePageId>
+  <odeParentPageId>page-mqb8uoop-s5kjreg4x</odeParentPageId>
+  <pageName>PRESENTACIÓN DEL PROYECTO</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRESENTACIÓN DEL PROYECTO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRESENTACIÓN DEL PROYECTO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mqb8uoov-aaw84n3h1</odePageId>
+      <odeBlockId>block-1781202941730-c32xyotmr</odeBlockId>
+      <blockName>Presentación del proyecto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mqb8uoov-aaw84n3h1</odePageId>
+          <odeBlockId>block-1781202941730-c32xyotmr</odeBlockId>
+          <odeIdeviceId>idevice-1781202941728-6xtlg69py</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En esta <strong>situación de aprendizaje</strong> nos convertiremos en <strong>exploradores del lenguaje.</strong> A través de cuentos digitales, pictogramas y herramientas tecnológicas mejoraremos nuestra comprensión y expresión oral. Al finalizar <strong>crearemos nuestro propio Cuaderno Digital de Exploradores del Lenguaje.</strong></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1781202941728-6xtlg69py","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En esta <strong>situación de aprendizaje</strong> nos convertiremos en <strong>exploradores del lenguaje.</strong> A través de cuentos digitales, pictogramas y herramientas tecnológicas mejoraremos nuestra comprensión y expresión oral. Al finalizar <strong>crearemos nuestro propio Cuaderno Digital de Exploradores del Lenguaje.</strong></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mqb8uoov-aaw84n3h1</odePageId>
+      <odeBlockId>block-1781201649982-lp6wbdbyg</odeBlockId>
+      <blockName>Presentación del proyecto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mqb8uoov-aaw84n3h1</odePageId>
+          <odeBlockId>block-1781201649982-lp6wbdbyg</odeBlockId>
+          <odeIdeviceId>idevice-1781201649975-wz43dlxv2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/exploradores del lenguaje 2.1.png" width="1414" height="2000" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1781201649975-wz43dlxv2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/exploradores del lenguaje 2.1.png\" width=\"1414\" height=\"2000\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mqb8uop0-m41oh4y0u</odePageId>
+  <odeParentPageId>page-mqb8uoop-s5kjreg4x</odeParentPageId>
+  <pageName>PROTECCIÓN DE DATOS Y CIUDADANÍA DIGITAL</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PROTECCIÓN DE DATOS Y CIUDADANÍA DIGITAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PROTECCIÓN DE DATOS Y CIUDADANÍA DIGITAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mqb8uop0-m41oh4y0u</odePageId>
+      <odeBlockId>block-1781203471055-2pnutb0ux</odeBlockId>
+      <blockName>Protección de datos y ciudadanía digital</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mqb8uop0-m41oh4y0u</odePageId>
+          <odeBlockId>block-1781203471055-2pnutb0ux</odeBlockId>
+          <odeIdeviceId>idevice-1781203471051-lst3r54xf</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En este proyecto aprenderemos a <strong>utilizar</strong> las <strong>herramientas digitales de forma segura y responsable, </strong>respetando nuestra privacidad y la de los demás. También conoceremos la importancia de proteger nuestros datos personales y cuidar nuestra huella digital.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1781203471051-lst3r54xf","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En este proyecto aprenderemos a <strong>utilizar</strong> las <strong>herramientas digitales de forma segura y responsable, </strong>respetando nuestra privacidad y la de los demás. También conoceremos la importancia de proteger nuestros datos personales y cuidar nuestra huella digital.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mqb8uop0-m41oh4y0u</odePageId>
+      <odeBlockId>block-1781203042135-bpiam1nsx</odeBlockId>
+      <blockName>PROTECCIÓN DE DATOS Y CIUDADANÍA DIGITAL</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mqb8uop0-m41oh4y0u</odePageId>
+          <odeBlockId>block-1781203042135-bpiam1nsx</odeBlockId>
+          <odeIdeviceId>idevice-1781203042134-37migg885</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Captura de pantalla 2026-06-11 204105.png" width="677" height="859" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1781203042134-37migg885","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-06-11 204105.png\" width=\"677\" height=\"859\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mqb8uop3-qmg11td8a</odePageId>
+  <odeParentPageId>page-mqb8uoop-s5kjreg4x</odeParentPageId>
+  <pageName>📖 Nuestro Producto Final</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>📖 Nuestro Producto Final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>📖 Nuestro Producto Final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mqb8uop3-qmg11td8a</odePageId>
+      <odeBlockId>block-1781204018625-1eruy7vi5</odeBlockId>
+      <blockName>Producto final</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mqb8uop3-qmg11td8a</odePageId>
+          <odeBlockId>block-1781204018625-1eruy7vi5</odeBlockId>
+          <odeIdeviceId>idevice-1781204018623-y78okfvuk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Captura de pantalla 2026-06-11 205248.png" width="773" height="515" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1781204018623-y78okfvuk","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-06-11 205248.png\" width=\"773\" height=\"515\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mqb8uop3-qmg11td8a</odePageId>
+      <odeBlockId>block-1781204071138-2b0np6zur</odeBlockId>
+      <blockName>Nuestro producto final</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mqb8uop3-qmg11td8a</odePageId>
+          <odeBlockId>block-1781204071138-2b0np6zur</odeBlockId>
+          <odeIdeviceId>idevice-1781204071134-tozk85081</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Al finalizar esta situación de aprendizaje crearemos un cuento interactivo digital utilizando herramientas<strong> como Canva y Genially.</strong></p>
+<p>A través de este p<strong>royecto incorporaremos imágenes, pictogramas, frases y grabaciones de voz</strong> para mostrar nuestros avances en comprensión y expresión oral.</p>
+<p>Esta actividad nos permitirá <strong>desarrollar </strong>nuestra <strong>creatividad,</strong> mejorar nuestras <strong>habilidades comunicativas </strong>y utilizar las tecnologías digitales de forma segura y responsable.</p>
+<p><strong>El producto final</strong> será presentado al grupo-clase, favoreciendo la<strong> participación, la expresión personal y el uso inclusivo de las tecnologías digitales.</strong></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1781204071134-tozk85081","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Al finalizar esta situación de aprendizaje crearemos un cuento interactivo digital utilizando herramientas<strong> como Canva y Genially.</strong></p>\n<p>A través de este p<strong>royecto incorporaremos imágenes, pictogramas, frases y grabaciones de voz</strong> para mostrar nuestros avances en comprensión y expresión oral.</p>\n<p>Esta actividad nos permitirá <strong>desarrollar </strong>nuestra <strong>creatividad,</strong> mejorar nuestras <strong>habilidades comunicativas </strong>y utilizar las tecnologías digitales de forma segura y responsable.</p>\n<p><strong>El producto final</strong> será presentado al grupo-clase, favoreciendo la<strong> participación, la expresión personal y el uso inclusivo de las tecnologías digitales.</strong></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mqb8uop4-rg7j2by7o</odePageId>
+  <odeParentPageId>page-mqb8uoop-s5kjreg4x</odeParentPageId>
+  <pageName>Recursos y curación de contenidos</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos y curación de contenidos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos y curación de contenidos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Recursos y curación de contenidos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mqb8uop4-rg7j2by7o</odePageId>
+      <odeBlockId>block-1781284241059-zokxxdn4o</odeBlockId>
+      <blockName>Recursos y curación de contenidos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mqb8uop4-rg7j2by7o</odePageId>
+          <odeBlockId>block-1781284241059-zokxxdn4o</odeBlockId>
+          <odeIdeviceId>idevice-1781284241057-71bk3gra1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>1. CURACIÓN DE CONTENIDOS (ALUMNADO)</strong><br />Herramienta: Padlet</p>
+<p><a href="https://padlet.com/eoemartos/recursos-digitales-para-el-desarrollo-del-lenguaje-en-audici-apfc22amam39hech" title="">https://padlet.com/eoemartos/recursos-digitales-para-el-desarrollo-del-lenguaje-en-audici-apfc22amam39hech</a></p>
+<p>Descripción:<br />Este Padlet recoge una selección de recursos digitales destinados al alumnado de Audición y Lenguaje, con el objetivo de favorecer el desarrollo del lenguaje oral, la conciencia fonológica, la articulación, la comprensión y la lectoescritura.</p>
+<p>Los contenidos han sido filtrados y organizados mediante un proceso de selección y análisis pedagógico, priorizando recursos visuales, interactivos y accesibles adaptados a las necesidades del alumnado.</p>
+<p>Se han estructurado por áreas de intervención para facilitar su uso en el aula y mejorar el proceso de enseñanza-aprendizaje.</p>
+<p> <br title="" /><strong>2. CURACIÓN DE CONTENIDOS (DOCENTE)</strong><br />Herramienta: Wakelet<br /><a href="https://wakelet.com/wake/eNrUdlVAmLKq5TzaF1wlw">https://wakelet.com/wake/eNrUdlVAmLKq5TzaF1wlw</a><br /></p>
+<p><strong>Descripción:</strong><br />Esta curación de contenidos recoge herramientas digitales utilizadas en la práctica docente en el área de Audición y Lenguaje.</p>
+<p>Los recursos han sido seleccionados mediante un proceso de filtrado y análisis, priorizando su utilidad educativa para la creación de materiales, la evaluación, la intervención y la organización del aula.</p>
+<p>Se han organizado en función de su aplicabilidad directa en el contexto educativo y su contribución a la mejora de la práctica docente.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1781284241057-71bk3gra1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>1. CURACIÓN DE CONTENIDOS (ALUMNADO)</strong><br />Herramienta: Padlet</p>\n<p><a href=\"https://padlet.com/eoemartos/recursos-digitales-para-el-desarrollo-del-lenguaje-en-audici-apfc22amam39hech\" title=\"\">https://padlet.com/eoemartos/recursos-digitales-para-el-desarrollo-del-lenguaje-en-audici-apfc22amam39hech</a></p>\n<p>Descripción:<br />Este Padlet recoge una selección de recursos digitales destinados al alumnado de Audición y Lenguaje, con el objetivo de favorecer el desarrollo del lenguaje oral, la conciencia fonológica, la articulación, la comprensión y la lectoescritura.</p>\n<p>Los contenidos han sido filtrados y organizados mediante un proceso de selección y análisis pedagógico, priorizando recursos visuales, interactivos y accesibles adaptados a las necesidades del alumnado.</p>\n<p>Se han estructurado por áreas de intervención para facilitar su uso en el aula y mejorar el proceso de enseñanza-aprendizaje.</p>\n<p> <br title=\"\" /><strong>2. CURACIÓN DE CONTENIDOS (DOCENTE)</strong><br />Herramienta: Wakelet<br /><a href=\"https://wakelet.com/wake/eNrUdlVAmLKq5TzaF1wlw\">https://wakelet.com/wake/eNrUdlVAmLKq5TzaF1wlw</a><br /></p>\n<p><strong>Descripción:</strong><br />Esta curación de contenidos recoge herramientas digitales utilizadas en la práctica docente en el área de Audición y Lenguaje.</p>\n<p>Los recursos han sido seleccionados mediante un proceso de filtrado y análisis, priorizando su utilidad educativa para la creación de materiales, la evaluación, la intervención y la organización del aula.</p>\n<p>Se han organizado en función de su aplicabilidad directa en el contexto educativo y su contribución a la mejora de la práctica docente.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mqb8uop6-p0khjonvy</odePageId>
+  <odeParentPageId>page-mqb8uoop-s5kjreg4x</odeParentPageId>
+  <pageName>Línea temporal del Proyecto</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal del Proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal del Proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Línea temporal del Proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mqb8uop6-p0khjonvy</odePageId>
+      <odeBlockId>block-1781284646074-vf3l6n5v6</odeBlockId>
+      <blockName>Presentación de la línea temporal</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mqb8uop6-p0khjonvy</odePageId>
+          <odeBlockId>block-1781284646074-vf3l6n5v6</odeBlockId>
+          <odeIdeviceId>idevice-1781284646072-6k8vtzae0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La siguiente <strong>línea temporal </strong>muestra la organización de las actividades que se desarrollarán durante la situación de aprendizaje "Exploradores del lenguaje". A través de estas sesiones, el alumnado trabajará progresivamente la comprensión oral, la expresión oral y escrita, así como el uso de herramientas digitales para la elaboración del producto final.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1781284646072-6k8vtzae0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La siguiente <strong>línea temporal </strong>muestra la organización de las actividades que se desarrollarán durante la situación de aprendizaje \"Exploradores del lenguaje\". A través de estas sesiones, el alumnado trabajará progresivamente la comprensión oral, la expresión oral y escrita, así como el uso de herramientas digitales para la elaboración del producto final.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mqb8uop6-p0khjonvy</odePageId>
+      <odeBlockId>block-1781284747286-q1dhovypq</odeBlockId>
+      <blockName>Línea temporal</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mqb8uop6-p0khjonvy</odePageId>
+          <odeBlockId>block-1781284747286-q1dhovypq</odeBlockId>
+          <odeIdeviceId>idevice-1781284747284-fl4hfe89t</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><br /></p>
+<p><br /></p>
+<p><img src="{{context_path}}/content/resources/Captura de pantalla 2026-06-09 091702.png" width="642" height="459" alt="" /></p>
+<p><img src="{{context_path}}/content/resources/Captura de pantalla 2026-06-09 091730.png" width="645" height="454" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1781284747284-fl4hfe89t","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><br /></p>\n<p><br /></p>\n<p><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-06-09 091702.png\" width=\"642\" height=\"459\" alt=\"\" /></p>\n<p><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-06-09 091730.png\" width=\"645\" height=\"454\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mqb8uop7-0813jquq3</odePageId>
+  <odeParentPageId>page-mqb8uoop-s5kjreg4x</odeParentPageId>
+  <pageName>Evaluación</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mqb8uop7-0813jquq3</odePageId>
+      <odeBlockId>block-1781285070119-o2chjrsjx</odeBlockId>
+      <blockName>Evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mqb8uop7-0813jquq3</odePageId>
+          <odeBlockId>block-1781285070119-o2chjrsjx</odeBlockId>
+          <odeIdeviceId>idevice-1781285070117-tup2kkznq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La <strong>evaluación</strong> de la situación de aprendizaje "Exploradores del lenguaje" será<strong> continua, formativa e inclusiva. </strong>Se llevará a cabo a través de diferentes instrumentos que permitirán valorar el progreso del alumnado, identificar sus necesidades y adaptar la intervención educativa durante todo el proceso de aprendizaje.</p>
+<p>Para ello se utilizarán criterios de evaluación vinculados a las tareas propuestas y diversos instrumentos de evaluación que faciliten la recogida de información de manera objetiva y sistemática.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1781285070117-tup2kkznq","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La <strong>evaluación</strong> de la situación de aprendizaje \"Exploradores del lenguaje\" será<strong> continua, formativa e inclusiva. </strong>Se llevará a cabo a través de diferentes instrumentos que permitirán valorar el progreso del alumnado, identificar sus necesidades y adaptar la intervención educativa durante todo el proceso de aprendizaje.</p>\n<p>Para ello se utilizarán criterios de evaluación vinculados a las tareas propuestas y diversos instrumentos de evaluación que faciliten la recogida de información de manera objetiva y sistemática.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mqb8uop8-0f8xjpgqh</odePageId>
+  <odeParentPageId>page-mqb8uop7-0813jquq3</odeParentPageId>
+  <pageName>Criterios de Evaluación</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios de Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios de Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mqb8uop8-0f8xjpgqh</odePageId>
+      <odeBlockId>block-1781285188003-qngq219kh</odeBlockId>
+      <blockName>Criterios de Evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mqb8uop8-0f8xjpgqh</odePageId>
+          <odeBlockId>block-1781285188003-qngq219kh</odeBlockId>
+          <odeIdeviceId>idevice-1781285187999-s2h0x2g71</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Los<strong> criterios de evaluación</strong> se encuentran asociados a las diferentes actividades de la situación de aprendizaje y permiten valorar el grado de adquisición de los aprendizajes previstos.</p>
+<table border="1" style="width: 100.048%;">
+<tbody>
+<tr>
+<td style="width: 18.843%;"><strong>TAREA</strong></td>
+<td style="width: 29.6435%;"><strong>CRITERIO DE EVALUACIÓN</strong></td>
+<td style="width: 17.284%;"><strong>AGRUPAMIENTO</strong></td>
+<td style="width: 15.1224%;"><strong>TIEMPO APROXIMADO</strong></td>
+<td style="width: 19.0831%;"><strong>HERRAMIENTAS DIGITALES</strong></td>
+</tr>
+<tr>
+<td style="width: 18.843%;">Escucha y comprensión de un cuento modelo</td>
+<td style="width: 29.6435%;">Comprender información oral muy sencilla, identificando ideas principales en textos orales y multimodales.</td>
+<td style="width: 17.284%;">
+<p>Individual /</p>
+<p>Grupo clase</p>
+</td>
+<td style="width: 15.1224%;">1 sesión</td>
+<td style="width: 19.0831%;">Audiocuento, tablet, Genially</td>
+</tr>
+<tr>
+<td style="width: 18.843%;">Identificación de personajes y elementos del cuento</td>
+<td style="width: 29.6435%;">Reconocer elementos básicos de textos narrativos (personajes, escenarios y acciones) con apoyo visual.</td>
+<td style="width: 17.284%;">Individual</td>
+<td style="width: 15.1224%;">1 sesión</td>
+<td style="width: 19.0831%;">Pictogramas ARASAAC, Genially</td>
+</tr>
+<tr>
+<td style="width: 18.843%;">Secuenciación de escenas del cuento</td>
+<td style="width: 29.6435%;">Ordenar secuencias simples de hechos en textos narrativos con apoyo visual.</td>
+<td style="width: 17.284%;">Individual / Guiado</td>
+<td style="width: 15.1224%;">1-2 sesiones</td>
+<td style="width: 19.0831%;">Canva, pictogramas, tarjetas digitales</td>
+</tr>
+<tr>
+<td style="width: 18.843%;">Construcción de frases del cuento</td>
+<td style="width: 29.6435%;">Utilizar estructuras oracionales simples para narrar acciones o describir personajes con apoyo visual.</td>
+<td style="width: 17.284%;">Individual</td>
+<td style="width: 15.1224%;">2 sesiones</td>
+<td style="width: 19.0831%;">App CAA, pizarra digital, pictogramas</td>
+</tr>
+<tr>
+<td style="width: 18.843%;">Grabación de narración oral del cuento</td>
+<td style="width: 29.6435%;">Producir mensajes orales sencillos y comprensibles relacionados con un texto narrativo.</td>
+<td style="width: 17.284%;">Individual</td>
+<td style="width: 15.1224%;">1 sesión</td>
+<td style="width: 19.0831%;">Tablet, grabadora de voz</td>
+</tr>
+<tr>
+<td style="width: 18.843%;">Creación del cuento interactivo final</td>
+<td style="width: 29.6435%;">Elaborar producciones multimodales sencillas integrando elementos visuales, orales y digitales.</td>
+<td style="width: 17.284%;">Individual/pequeño grupo</td>
+<td style="width: 15.1224%;">2-3 sesiones</td>
+<td style="width: 19.0831%;">Canva, Genially, tablet</td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1781285187999-s2h0x2g71","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Los<strong> criterios de evaluación</strong> se encuentran asociados a las diferentes actividades de la situación de aprendizaje y permiten valorar el grado de adquisición de los aprendizajes previstos.</p>\n<table border=\"1\" style=\"width: 100.048%;\">\n<tbody>\n<tr>\n<td style=\"width: 18.843%;\"><strong>TAREA</strong></td>\n<td style=\"width: 29.6435%;\"><strong>CRITERIO DE EVALUACIÓN</strong></td>\n<td style=\"width: 17.284%;\"><strong>AGRUPAMIENTO</strong></td>\n<td style=\"width: 15.1224%;\"><strong>TIEMPO APROXIMADO</strong></td>\n<td style=\"width: 19.0831%;\"><strong>HERRAMIENTAS DIGITALES</strong></td>\n</tr>\n<tr>\n<td style=\"width: 18.843%;\">Escucha y comprensión de un cuento modelo</td>\n<td style=\"width: 29.6435%;\">Comprender información oral muy sencilla, identificando ideas principales en textos orales y multimodales.</td>\n<td style=\"width: 17.284%;\">\n<p>Individual /</p>\n<p>Grupo clase</p>\n</td>\n<td style=\"width: 15.1224%;\">1 sesión</td>\n<td style=\"width: 19.0831%;\">Audiocuento, tablet, Genially</td>\n</tr>\n<tr>\n<td style=\"width: 18.843%;\">Identificación de personajes y elementos del cuento</td>\n<td style=\"width: 29.6435%;\">Reconocer elementos básicos de textos narrativos (personajes, escenarios y acciones) con apoyo visual.</td>\n<td style=\"width: 17.284%;\">Individual</td>\n<td style=\"width: 15.1224%;\">1 sesión</td>\n<td style=\"width: 19.0831%;\">Pictogramas ARASAAC, Genially</td>\n</tr>\n<tr>\n<td style=\"width: 18.843%;\">Secuenciación de escenas del cuento</td>\n<td style=\"width: 29.6435%;\">Ordenar secuencias simples de hechos en textos narrativos con apoyo visual.</td>\n<td style=\"width: 17.284%;\">Individual / Guiado</td>\n<td style=\"width: 15.1224%;\">1-2 sesiones</td>\n<td style=\"width: 19.0831%;\">Canva, pictogramas, tarjetas digitales</td>\n</tr>\n<tr>\n<td style=\"width: 18.843%;\">Construcción de frases del cuento</td>\n<td style=\"width: 29.6435%;\">Utilizar estructuras oracionales simples para narrar acciones o describir personajes con apoyo visual.</td>\n<td style=\"width: 17.284%;\">Individual</td>\n<td style=\"width: 15.1224%;\">2 sesiones</td>\n<td style=\"width: 19.0831%;\">App CAA, pizarra digital, pictogramas</td>\n</tr>\n<tr>\n<td style=\"width: 18.843%;\">Grabación de narración oral del cuento</td>\n<td style=\"width: 29.6435%;\">Producir mensajes orales sencillos y comprensibles relacionados con un texto narrativo.</td>\n<td style=\"width: 17.284%;\">Individual</td>\n<td style=\"width: 15.1224%;\">1 sesión</td>\n<td style=\"width: 19.0831%;\">Tablet, grabadora de voz</td>\n</tr>\n<tr>\n<td style=\"width: 18.843%;\">Creación del cuento interactivo final</td>\n<td style=\"width: 29.6435%;\">Elaborar producciones multimodales sencillas integrando elementos visuales, orales y digitales.</td>\n<td style=\"width: 17.284%;\">Individual/pequeño grupo</td>\n<td style=\"width: 15.1224%;\">2-3 sesiones</td>\n<td style=\"width: 19.0831%;\">Canva, Genially, tablet</td>\n</tr>\n</tbody>\n</table>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mqb8uopa-yrlxiio20</odePageId>
+  <odeParentPageId>page-mqb8uop7-0813jquq3</odeParentPageId>
+  <pageName>Instrumentos de evaluación</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mqb8uopa-yrlxiio20</odePageId>
+      <odeBlockId>block-1781286123530-40duazod8</odeBlockId>
+      <blockName>Instrumentos de evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mqb8uopa-yrlxiio20</odePageId>
+          <odeBlockId>block-1781286123530-40duazod8</odeBlockId>
+          <odeIdeviceId>idevice-1781286123527-1x5bu51gr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La evaluación de la situación de aprendizaje "Exploradores del lenguaje" será continua, formativa e inclusiva. Para recoger información sobre el progreso del alumnado se utilizarán diferentes instrumentos de evaluación que permitan valorar los aprendizajes adquiridos y adaptar la intervención educativa a las necesidades detectadas.</p>
+<p><strong>1. Lista de cotejo</strong><br />Se utilizará durante el desarrollo de las actividades para observar la comprensión oral, la identificación de personajes, la construcción de frases, la participación y el uso de apoyos visuales.</p>
+<p><img src="{{context_path}}/content/resources/Captura de pantalla 2026-06-09 103156.png" width="501" height="225" alt="" /></p>
+<p></p>
+<p><strong>2. Rúbrica del producto final</strong><br />Se empleará para evaluar el cuento interactivo elaborado por el alumnado.</p>
+<p><img src="{{context_path}}/content/resources/Captura de pantalla 2026-06-12 194808.png" width="459" height="202" alt="" /></p>
+<p><strong>3. Diana de autoevaluación</strong><br />Permitirá al alumnado reflexionar sobre su propio aprendizaje al finalizar el proyecto.</p>
+<p><img src="{{context_path}}/content/resources/Captura de pantalla 2026-06-09 104734.png" width="419" height="288" alt="" /></p>
+<p><strong>Triangulación de datos</strong><br />La información obtenida mediante la lista de cotejo, la rúbrica y la diana de autoevaluación permitirá obtener una visión global del progreso del alumnado y adaptar los apoyos y recursos necesarios para favorecer su aprendizaje.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1781286123527-1x5bu51gr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La evaluación de la situación de aprendizaje \"Exploradores del lenguaje\" será continua, formativa e inclusiva. Para recoger información sobre el progreso del alumnado se utilizarán diferentes instrumentos de evaluación que permitan valorar los aprendizajes adquiridos y adaptar la intervención educativa a las necesidades detectadas.</p>\n<p><strong>1. Lista de cotejo</strong><br />Se utilizará durante el desarrollo de las actividades para observar la comprensión oral, la identificación de personajes, la construcción de frases, la participación y el uso de apoyos visuales.</p>\n<p><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-06-09 103156.png\" width=\"501\" height=\"225\" alt=\"\" /></p>\n<p></p>\n<p><strong>2. Rúbrica del producto final</strong><br />Se empleará para evaluar el cuento interactivo elaborado por el alumnado.</p>\n<p><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-06-12 194808.png\" width=\"459\" height=\"202\" alt=\"\" /></p>\n<p><strong>3. Diana de autoevaluación</strong><br />Permitirá al alumnado reflexionar sobre su propio aprendizaje al finalizar el proyecto.</p>\n<p><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-06-09 104734.png\" width=\"419\" height=\"288\" alt=\"\" /></p>\n<p><strong>Triangulación de datos</strong><br />La información obtenida mediante la lista de cotejo, la rúbrica y la diana de autoevaluación permitirá obtener una visión global del progreso del alumnado y adaptar los apoyos y recursos necesarios para favorecer su aprendizaje.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mqb8uopb-ay6o4vlj1</odePageId>
+  <odeParentPageId>page-mqb8uoop-s5kjreg4x</odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mqb8uopb-ay6o4vlj1</odePageId>
+      <odeBlockId>block-1781286744864-0l49zuv20</odeBlockId>
+      <blockName>Guía didáctica</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mqb8uopb-ay6o4vlj1</odePageId>
+          <odeBlockId>block-1781286744864-0l49zuv20</odeBlockId>
+          <odeIdeviceId>idevice-1781286744862-fu0c1yx5h</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Descripción de la situación de aprendizaje</strong></p>
+<p><br />La situación de aprendizaje "<strong>Exploradores del lenguaje"</strong> está dirigida al alumnado que<strong> recibe apoyo en el área de Audición y Lenguaje, además del resto de alumnado.</strong> Su finalidad es<strong> favorecer</strong> el desarrollo de la <strong>comprensión oral, la expresión oral y escrita</strong>, así como el uso funcional de <strong>herramientas digitales</strong> mediante la <strong>creación de un cuento interactivo.</strong></p>
+<p>El producto final consistirá en la elaboración de un <strong>cuento digital utilizando herramientas como Genially y Canva,</strong> integrando imágenes, pictogramas, audios y otros recursos visuales adaptados a las necesidades del alumnado.</p>
+<p> <br /><strong>Relación entre tareas y criterios de evaluación</strong><br />La relación entre las actividades desarrolladas y los criterios de evaluación establecidos se encuentra recogida en el <strong>apartado "Evaluación" </strong>de este recurso, donde se detallan las tareas, los criterios asociados, la temporalización, los agrupamientos y las herramientas digitales empleadas.</p>
+<p><br /><strong>Competencias específicas</strong><br />Esta situación de aprendizaje contribuye al desarrollo de competencias relacionadas con:</p>
+<p>La comunicación oral y escrita.<br />La comprensión y producción de textos sencillos.<br />El uso seguro, creativo y responsable de las tecnologías digitales.<br />La creación de contenidos digitales adaptados a diferentes contextos de aprendizaje.<br />La participación activa y autónoma en actividades individuales y cooperativas.<br /> <br /><strong>Metodología</strong><br />La propuesta se fundamenta en metodologías <strong>activas, inclusivas y centradas en el alumnado.</strong></p>
+<p>Se promoverá la participación activa mediante<strong> actividades manipulativas, visuales y digitales,</strong> favoreciendo el aprendizaje significativo y la generalización de los contenidos trabajados.</p>
+<p>Las herramientas digitales utilizadas permitirán adaptar los materiales a las necesidades individuales del alumnado y aumentar su motivación e implicación en el proceso de aprendizaje.</p>
+<p> <br /><strong>Atención a la diversidad y Diseño Universal para el Aprendizaje (DUA)</strong><br />La situación de aprendizaje <strong>se ha diseñado siguiendo los principios del Diseño Universal para el Aprendizaje (DUA),</strong> garantizando la participación de todo el alumnado mediante:</p>
+<p><strong>Múltiples formas de representación</strong><br />Uso de pictogramas.<br />Imágenes y apoyos visuales.<br />Audios y recursos multimedia.<br />Lenguaje claro y adaptado.<br /><strong>Múltiples formas de acción y expresión</strong><br />Producción oral.<br />Creación de materiales digitales.<br />Uso de herramientas tecnológicas accesibles.<br />Actividades manipulativas y visuales.<br /><strong>Múltiples formas de implicación</strong><br />Actividades motivadoras.<br />Uso de recursos interactivos.<br />Participación activa en la creación del producto final.<br />Adaptación a diferentes ritmos y estilos de aprendizaje.<br /> <br /><strong>Gestión de incidencias técnicas</strong><br />Los posibles problemas técnicos se abordarán mediante una <strong>planificación flexible y preventiva.</strong></p>
+<p>Se dispondrá de materiales alternativos en formato analógico, como pictogramas impresos, secuencias visuales y recursos descargados previamente, que permitan continuar las actividades en caso de incidencias tecnológicas.</p>
+<p>Antes de cada sesión se comprobará el correcto funcionamiento de las herramientas digitales utilizadas. Asimismo, se contará con el apoyo del responsable TIC del centro cuando sea necesario.</p>
+<p> <br /><strong>Recomendaciones para el profesorado</strong><br />Comprobar previamente el acceso a los recursos digitales.<br />Adaptar los apoyos visuales según las necesidades del alumnado.<br />Favorecer la participación activa y el trabajo cooperativo.<br />Utilizar la evaluación continua para ajustar la intervención educativa.<br />Promover un uso seguro, responsable y creativo de las tecnologías digitales.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1781286744862-fu0c1yx5h","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Descripción de la situación de aprendizaje</strong></p>\n<p><br />La situación de aprendizaje \"<strong>Exploradores del lenguaje\"</strong> está dirigida al alumnado que<strong> recibe apoyo en el área de Audición y Lenguaje, además del resto de alumnado.</strong> Su finalidad es<strong> favorecer</strong> el desarrollo de la <strong>comprensión oral, la expresión oral y escrita</strong>, así como el uso funcional de <strong>herramientas digitales</strong> mediante la <strong>creación de un cuento interactivo.</strong></p>\n<p>El producto final consistirá en la elaboración de un <strong>cuento digital utilizando herramientas como Genially y Canva,</strong> integrando imágenes, pictogramas, audios y otros recursos visuales adaptados a las necesidades del alumnado.</p>\n<p> <br /><strong>Relación entre tareas y criterios de evaluación</strong><br />La relación entre las actividades desarrolladas y los criterios de evaluación establecidos se encuentra recogida en el <strong>apartado \"Evaluación\" </strong>de este recurso, donde se detallan las tareas, los criterios asociados, la temporalización, los agrupamientos y las herramientas digitales empleadas.</p>\n<p><br /><strong>Competencias específicas</strong><br />Esta situación de aprendizaje contribuye al desarrollo de competencias relacionadas con:</p>\n<p>La comunicación oral y escrita.<br />La comprensión y producción de textos sencillos.<br />El uso seguro, creativo y responsable de las tecnologías digitales.<br />La creación de contenidos digitales adaptados a diferentes contextos de aprendizaje.<br />La participación activa y autónoma en actividades individuales y cooperativas.<br /> <br /><strong>Metodología</strong><br />La propuesta se fundamenta en metodologías <strong>activas, inclusivas y centradas en el alumnado.</strong></p>\n<p>Se promoverá la participación activa mediante<strong> actividades manipulativas, visuales y digitales,</strong> favoreciendo el aprendizaje significativo y la generalización de los contenidos trabajados.</p>\n<p>Las herramientas digitales utilizadas permitirán adaptar los materiales a las necesidades individuales del alumnado y aumentar su motivación e implicación en el proceso de aprendizaje.</p>\n<p> <br /><strong>Atención a la diversidad y Diseño Universal para el Aprendizaje (DUA)</strong><br />La situación de aprendizaje <strong>se ha diseñado siguiendo los principios del Diseño Universal para el Aprendizaje (DUA),</strong> garantizando la participación de todo el alumnado mediante:</p>\n<p><strong>Múltiples formas de representación</strong><br />Uso de pictogramas.<br />Imágenes y apoyos visuales.<br />Audios y recursos multimedia.<br />Lenguaje claro y adaptado.<br /><strong>Múltiples formas de acción y expresión</strong><br />Producción oral.<br />Creación de materiales digitales.<br />Uso de herramientas tecnológicas accesibles.<br />Actividades manipulativas y visuales.<br /><strong>Múltiples formas de implicación</strong><br />Actividades motivadoras.<br />Uso de recursos interactivos.<br />Participación activa en la creación del producto final.<br />Adaptación a diferentes ritmos y estilos de aprendizaje.<br /> <br /><strong>Gestión de incidencias técnicas</strong><br />Los posibles problemas técnicos se abordarán mediante una <strong>planificación flexible y preventiva.</strong></p>\n<p>Se dispondrá de materiales alternativos en formato analógico, como pictogramas impresos, secuencias visuales y recursos descargados previamente, que permitan continuar las actividades en caso de incidencias tecnológicas.</p>\n<p>Antes de cada sesión se comprobará el correcto funcionamiento de las herramientas digitales utilizadas. Asimismo, se contará con el apoyo del responsable TIC del centro cuando sea necesario.</p>\n<p> <br /><strong>Recomendaciones para el profesorado</strong><br />Comprobar previamente el acceso a los recursos digitales.<br />Adaptar los apoyos visuales según las necesidades del alumnado.<br />Favorecer la participación activa y el trabajo cooperativo.<br />Utilizar la evaluación continua para ajustar la intervención educativa.<br />Promover un uso seguro, responsable y creativo de las tecnologías digitales.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mqb8uopc-k9y3uckci</odePageId>
+  <odeParentPageId>page-mqb8uoop-s5kjreg4x</odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mqb8uopc-k9y3uckci</odePageId>
+      <odeBlockId>block-1781287200111-p148wqqmd</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mqb8uopc-k9y3uckci</odePageId>
+          <odeBlockId>block-1781287200111-p148wqqmd</odeBlockId>
+          <odeIdeviceId>idevice-1781287200109-0kqhw0jf4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" style="width: 100.024%;">
+<tbody>
+<tr>
+<td style="width: 49.9411%;">Título</td>
+<td style="width: 49.9411%;">Exploradores del lenguaje</td>
+</tr>
+<tr>
+<td style="width: 49.9411%;">Descripción</td>
+<td style="width: 49.9411%;">Situación de aprendizaje diseñada para favorecer el desarrollo de la comprensión y expresión oral y escrita mediante la creación de un cuento interactivo digital utilizando herramientas como Genially y Canva.</td>
+</tr>
+<tr>
+<td style="width: 49.9411%;">Autoría</td>
+<td style="width: 49.9411%;">Noelia Jiménez Párraga</td>
+</tr>
+<tr>
+<td style="width: 49.9411%;">Licencia</td>
+<td style="width: 49.9411%;">Creative Commons BY-SA 4.0</td>
+</tr>
+</tbody>
+</table>
+<p></p>
+<p>Este contenido fue creado con eXeLearning, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1781287200109-0kqhw0jf4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" style=\"width: 100.024%;\">\n<tbody>\n<tr>\n<td style=\"width: 49.9411%;\">Título</td>\n<td style=\"width: 49.9411%;\">Exploradores del lenguaje</td>\n</tr>\n<tr>\n<td style=\"width: 49.9411%;\">Descripción</td>\n<td style=\"width: 49.9411%;\">Situación de aprendizaje diseñada para favorecer el desarrollo de la comprensión y expresión oral y escrita mediante la creación de un cuento interactivo digital utilizando herramientas como Genially y Canva.</td>\n</tr>\n<tr>\n<td style=\"width: 49.9411%;\">Autoría</td>\n<td style=\"width: 49.9411%;\">Noelia Jiménez Párraga</td>\n</tr>\n<tr>\n<td style=\"width: 49.9411%;\">Licencia</td>\n<td style=\"width: 49.9411%;\">Creative Commons BY-SA 4.0</td>\n</tr>\n</tbody>\n</table>\n<p></p>\n<p>Este contenido fue creado con eXeLearning, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mqb8uopc-k9y3uckci</odePageId>
+      <odeBlockId>block-1781287978447-7091pi48t</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mqb8uopc-k9y3uckci</odePageId>
+          <odeBlockId>block-1781287978447-7091pi48t</odeBlockId>
+          <odeIdeviceId>idevice-1781287978446-cf6x03pc1</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">"Exploradores del lenguaje: Creamos nuestro cuaderno digital".</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Situación de Aprendizaje dirigida al alumnado de Educación Primaria en el área de Audición y Lenguaje. A través de la creación de un cuento digital interactivo, el alumnado desarrolla habilidades de comprensión y expresión oral, construcción de frases, secuenciación de historias y competencia digital mediante el uso de herramientas como Genially y Canva, aplicando los principios del Diseño Universal para el Aprendizaje (DUA).</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Noelia Jiménez Párraga</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
